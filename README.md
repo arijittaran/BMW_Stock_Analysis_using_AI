@@ -50,3 +50,9 @@ An end-to-end univariate econometric time series pipeline analyzing **26 years o
    export GEMINI_API_KEY="your_api_key_here"
    ```
 4. Open the `.ipynb` notebook in Jupyter and run the cells sequentially.
+
+## © License & Copyright
+Copyright © 2026 Arijit. All Rights Reserved.
+
+This repository is shared publicly for viewing and portfolio evaluation purposes only. No part of this code, notebook, or analysis may be copied, modified, distributed, or reused without explicit written permission from the author.
+
